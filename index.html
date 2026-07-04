@@ -2,10 +2,48 @@
 <html lamg = "en">
     <html style = "height: 100%; margin: 0;">
         <head>
+            <link rel = "stylesheet" href = "calc.css">
+            <script src = "calc.js" defer></script>
+            <title>Spider-man themed Calculator</title>
             <meta charset = "UTF-8">
             <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
         </head>
-        <body style="background-image: url(https://wallpapercave.com/wp/wp4140976.jpg); background-size: cover; background-position: center; background-repeat: no-repeat; height: 100%; margin: 0;";>
-            
+        <body style="background-image: url(https://wallpapercave.com/wp/wp4140976.jpg); background-size: cover; background-position: center; background-repeat: no-repeat; height: 100%; margin: 0;">
+            <alert></alert>
+            <div class = "calc">
+                <div class = "tag">Peter Parker's Calculator</div>
+                <div class = "tag-des"></div>
+                <div class = "screen">
+                    <div class = "history" id = "history">&nbsp;</div>
+                    <div class = "display" id = "display">0</div>
+            </div>
+
+            <div class = "grid">
+                <button class = "function" onclick = "clearAll()">CLEAR</button>
+                <button class = "function" onclick = "backspace()">⌫</button>
+                <button class = "function" onclick = "toggleSign()">+-</button>
+                <button class = "operator" onclick = "chooseOp('/')">/</button>
+
+                <button onclick = "inputDigit('7')">7</button>
+                <button onclick = "inputDigit('8')">8</button>
+                <button onclick = "inputDigit('9')">9</button>
+                <button class = "operator" onclick = "chooseOp('x')">x</button>
+
+                <button onclick = "inputDigit('4')">4</button>
+                <button onclick = "inputDigit('5')">5</button>
+                <button onclick = "inputDigit('6')">6</button>
+                <button class = "operator" onclick = "chooseOp('-')">-</button>
+
+                <button onclick = "inputDigit('1')">1</button>
+                <button onclick = "inputDigit('2')">2</button>
+                <button onclick = "inputDigit('3')">3</button>
+                <button class = "operator" onclick = "chooseOp('+')">+</button>
+
+                <button onclick = "inputDigit('0')">0</button>
+                <button onclick = "inputDigit('.')">.</button>
+                <button class = "equal" onclick = "equals()">=</button>
+            </div>
+        </div>
+    </div>
         </body>
     </html>
